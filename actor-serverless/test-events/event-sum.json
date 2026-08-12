@@ -1,0 +1,8 @@
+{
+  "httpMethod": "POST",
+  "path": "/tasks",
+  "body": "{\"operation\": \"sum\", \"data\": [3, 5, 12, 20]}",
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "httpMethod": "POST",
+  "path": "/tasks",
+  "body": "{\"operation\": \"string\", \"text\": \"UNIBE Sistemas Distribuidos\", \"op\": \"reverse\"}",
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "httpMethod": "POST",
+  "path": "/tasks",
+  "body": "{\"operation\": \"fail\"}",
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}
